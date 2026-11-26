@@ -19,6 +19,86 @@
             align-items: center;
         }
 
+        #video-container{
+            width: 100%;
+            height: 100%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #heading-container{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 900;
+            font-style: bold;
+            width: 30%;
+            height: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin-top: 68px;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        #para1{
+            font-size: 3rem;
+            font-weight: 600;
+            font-style: bold;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            display: flex;
+            width: 100%;
+        }
+
+        #para2{
+            font-size: 3rem;
+            font-weight: 600;
+            font-style: bold;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            display: flex;
+            width: 100%;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        
+        #para3{
+            font-size: 1.5rem;
+            font-weight: 600;
+            font-style: bold;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            display: flex;
+            width: 100%;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        #para4{
+            font-size: 1.5rem;
+            font-weight: 600;
+            font-style: bold;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            display: flex;
+            width: 100%;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        video{
+            width: 100%;
+            height: 100%;
+        }
+
         .content{
             width: 80%;
             height: 80%;
@@ -112,9 +192,44 @@
         .subItem:hover{
             color: white;
         }
+
+        .appdownload{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            padding: 30px;
+        }
+        .appdownload1:hover{
+            transform: perspective(1000px) translateZ(100px);
+        }
+        .appdownload.img{
+            width: 45%;
+            height: 40%;
+        }
     </style>
 </head>
 <body>
+    <header>
+        <div id="video-container" class="absolute inset-0 w-full h-full">
+            <video src="https://b.zmtcdn.com/data/file_assets/2627bbed9d6c068e50d2aadcca11ddbb1743095925.mp4" class="transition-opacity duration-400 overflow-clip pointer-events-none w-full h-full object-cover opacity-100" autoplay="" loop="" playsinline="" loading="lazy" style="overflow-clip-margin: content-box;" muted></video>
+
+            <div id="heading-container">
+                <h1>Zomato</h1>
+                <p id="para1">India’s #1</p>
+                <p id="para2">food delivery app</p>
+                <p id="para3">Experience fast & easy online</p>
+                <p id="para4">ordering on the Zomato app</p>
+                <div class="appdownload">
+                    <img class="appdownload1" src="https://b.zmtcdn.com/data/o2_assets/aad864bd17860b27634fe621001c32db1739350431.png" alt="" style="width: 45%;">
+                    <img class="appdownload1" src="https://b.zmtcdn.com/data/o2_assets/df6464de32f4a09262cee301f65aaa661739351256.png" alt="" style="width: 45%;">
+                </div>
+                
+            </div>
+        </div>
+    </header>
+    <footer>
     <div class="mainCon">
         <div class="content">
             <div id="mainheading">    
@@ -234,5 +349,6 @@
             </div>
         </div>
     </div>
+    </footer>
 </body>
 </html>
