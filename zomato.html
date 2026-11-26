@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .mainCon{
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .content{
+            width: 80%;
+            height: 80%;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .heading{
+            color: white;
+            font-size: 3rem;
+            font-weight: 900;
+            font-style: italic;
+            width: 153px;
+        }
+        .item{
+            width: 100%;
+            height: 80%;
+            
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .box{
+            width: 15%;
+            height: 90%;
+            
+        }
+        #box1{
+            display: flex;
+            flex-direction: column;
+            row-gap: 20px;
+        }
+        .subItem{
+            color: rgb(158, 155, 155);
+            font-size: 1.2rem;
+        }
+        #box2{
+            display: flex;
+            flex-direction: column;
+            row-gap: 20px;
+        }
+        #box3{
+            display: flex;
+            flex-direction: column;
+            row-gap: 20px;
+        }
+        #box4{
+            display: flex;
+            flex-direction: column;
+            row-gap: 20px;
+        }
+        .imgCon{
+            width: 20%;
+            height: 33px;
+            
+        }
+
+        .imgCon img{
+            width: 100%;
+            height: 100%;
+        }
+        #item2{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        #box5{
+            display: flex;
+            flex-direction: column;
+            row-gap: 20px;
+        }
+        #item3:hover{
+            transform: perspective(1000px) translateZ(100px);
+        }
+        #item4{
+            width: 80%;
+        }
+        #item4:hover{
+            transform: perspective(1000px) translateZ(100px);
+        }
+        #mainheading{
+            width: 153px;
+        }
+        .imgCon:hover{
+            transform: perspective(1000px) translateZ(100px);
+        }
+        .heading:hover{
+            transform: perspective(1000px) translateZ(100px);
+        }
+        .subItem:hover{
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainCon">
+        <div class="content">
+            <div id="mainheading">    
+                <a href="https://www.zomato.com/" target="_blank" style="text-decoration: none;">
+                    <div class="heading">Zomato</div>
+                </a>
+            </div>
+            <div class="item">
+                <div class="box" id="box1">
+                    <div class="subItem" style="color: white; font-size: 1.3rem;">Eternal</div>
+                    <a href="https://www.blinkit.com/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Blinkit</div>
+                    </a>
+                    <a href="https://www.zomato.com/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Zomato</div>
+                    </a>
+                    <a href="https://www.district.in/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">District</div>
+                    </a>
+                    <a href="https://www.feedingindia.org/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Feeding India</div>
+                    </a>
+                    <a href="https://www.sbicard.com/en/personal/credit-cards/credit-card-offers/zomato-credit-card.page" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Internal SBI Credit Card</div>
+                    </a>
+                    <a href="https://www.zomato.com/indore/delivery?c=QR_Web_20250220_HP&af_xp=custom&onelink_id=xqzv&deep_link_value=zomato://home&af_dp=zomato://home&deep_link_sub1=zomato://home&is_retargeting=true&shortlink=xsm2vxb4&af_force_deeplink=true&pid=Z_Digital&source_caller=ui" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Zomato Delivery</div>
+                    </a>
+                </div>
+                <div class="box" id="box2">
+                    <div class="subItem" style="color: white; font-size: 1.3rem;">For Restaurants</div>
+                    <a href="https://www.zomato.com/partner-with-us/new/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Partner With Us</div>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.application.services.partner&amp;hl=en_IN&amp;gl=US" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Apps For You</div>
+                    </a>
+                    <a href="https://www.zomato.com/restaurant-expansion-consulting-services/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Restaurant Consulting</div>
+                    </a>
+                </div>
+                <div class="box" id="box3">
+                    <div class="subItem" style="color: white; font-size: 1.3rem;">For Delivery Partner</div>
+                    <a href="https://www.zomato.com/deliver-food/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Partner With Us</div>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.zomato.delivery&hl=en_IN&gl=US" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Apps For You</div>
+                    </a>
+                </div>
+                <div class="box" id="box4">
+                    <div class="subItem" style="color: white; font-size: 1.3rem;">Learn More</div>
+                    <a href="https://www.zomato.com/policies/privacy/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Privacy</div>
+                    </a>
+
+                    <a href="https://www.zomato.com/policies/security/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Security</div>
+                    </a>
+
+                    <a href="https://www.zomato.com/policies/terms-of-service/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Terms of Service</div>
+                    </a>
+
+                    <a href="https://www.zomato.com/help/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Help & Support</div>
+                    </a>
+
+                    <a href="https://www.zomato.com/report-fraud/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Report A Fraud</div>
+                    </a>
+
+                    <a href="https://www.zomato.com/blog/" target="_blank" style="text-decoration: none;">
+                        <div class="subItem">Blog</div>
+                    </a>
+                </div>
+                <div class="box" id="box5">
+                    <div class="subItem" style="color: white; font-size: 1.3rem;">Social Links</div>
+                    <div id="item2" class="subItem">
+                        <div class="imgCon">
+                            <a href="https://www.linkedin.com" target="_blank">
+                                <img src="https://cdn-icons-png.flaticon.com/128/1384/1384014.png" alt="" style="border-radius: 8px; background-color: white;">
+                            </a>
+                        </div>
+                        <div class="imgCon">
+                            <a href="https://www.instagram.com" target="_blank">
+                                <img src="https://cdn-icons-png.flaticon.com/128/1384/1384015.png" alt="" style="border-radius: 8px; background-color: white;">
+                            </a>
+                        </div>
+                        <div class="imgCon">
+                            <a href="https://www.youtube.com" target="_blank">
+                                <img src="https://cdn-icons-png.flaticon.com/128/10110/10110362.png" alt="" style="border-radius: 8px; background-color: white;">
+                            </a> 
+                        </div>
+                        <div class="imgCon">
+                            <a href="https://www.twitter.com" target="_blank">
+                                <img src="https://cdn-icons-png.flaticon.com/128/4401/4401454.png" alt="" style="border-radius: 8px; background-color: white;">
+                            </a>
+                        </div>
+                        <div class="imgCon">
+                            <a href="https://www.facebook.com" target="_blank">
+                                <img src="https://cdn-icons-png.flaticon.com/128/3670/3670271.png" alt="" style="border-radius: 8px; background-color: white;">
+                            </a>
+                        </div>
+                    </div>
+                    <div id="item3" class="subItem">
+                        <a href="https://www.zomato.com/indore/delivery?c=QR_Web_20250220_HP&af_xp=custom&onelink_id=xqzv&deep_link_value=zomato://home&af_dp=zomato://home&deep_link_sub1=zomato://home&is_retargeting=true&shortlink=xsm2vxb4&af_force_deeplink=true&pid=Z_Digital&source_caller=ui" target="_blank">
+                            <img src="https://b.zmtcdn.com/data/o2_assets/df6464de32f4a09262cee301f65aaa661739351256.png" alt="" style="width: 80%;">
+                        </a>
+                    </div>
+                    <div id="item4" class="subItem">
+                        <a href="https://www.zomato.com/indore/delivery?deep_link_sub1=zomato://home&is_retargeting=true&c=QR_Web_20250220_HP&deep_link_value=zomato://home&source_caller=ui&pid=Z_Digital&af_dp=zomato://home&af_xp=custom&af_force_deeplink=true&onelink_id=xqzv&shortlink=xsm2vxb4" target="_blank">
+                            <img src="https://b.zmtcdn.com/data/o2_assets/aad864bd17860b27634fe621001c32db1739350431.png" alt="" style="width: 120%;">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
